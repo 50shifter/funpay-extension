@@ -1,0 +1,31 @@
+# Профиль Chrome из .tests/shot_redesign.js: бинарный профиль со своими куками.
+.tests/.chrome-tmp/
+coverage/
+
+# Дампы авторизованных страниц: там личные переписки, случайный коммит их соберёт.
+html/
+*.log
+
+# Рабочие черновики: ники покупателей, хэши заказов, список отложенных фич.
+/dfg.txt
+/fgfdg.txt
+/вфа.txt
+/шнейне пепе фа.txt
+/dfsdf.txt
+
+# Вне публичного репозитория: тесты и фикстуры живых страниц, dev-скрипты, черновик редизайна, разбор багов.
+/tests/
+/.tests/
+/tools/
+/redesign/
+/.backup/
+/.pi/
+/CODE-REVIEW.md
+/node_modules/
+/package.json
+/package-lock.json
+nul
+.DS_Store
+
+# Релизный пакет собирается локально и грузится ассетом в GitHub Releases — в git бинарники не кладём.
+/funpay-extension-*.zip

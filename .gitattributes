@@ -1,0 +1,7 @@
+# Переводы строк в репозитории — LF; на Windows-чекауте тоже, чтобы diff не шумел.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff binary
+*.woff2 binary

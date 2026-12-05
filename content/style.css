@@ -1,0 +1,1176 @@
+.chat-msg-translate {
+    color: brown;
+}
+
+.send-translate {
+    background-color: #4f9aef;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+    user-select: none;
+    padding: 3px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    color: #fff
+}
+
+.translate-state {
+    position: absolute;
+    right: 25px;
+    top: 20px;
+}
+
+.form-group.lot-field.bg-light-color.modal-custom-bg-block.modal-custom-bg-block-top {
+    position: relative;
+}
+
+.set-exact-price {
+    border-radius: 3px;
+    background: #4384d0;
+    border: none;
+    padding: 5px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-family: inherit;
+    font-weight: bold;
+    width: 200px;
+    box-sizing: border-box;
+    cursor: pointer;
+    color: #fff;
+    text-align: center;
+    user-select: none;
+}
+
+.col-md-3.col-sm-4.hidden-xs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: end;
+}
+
+.col-md-3.col-sm-4.hidden-xs .pull-right {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.analitik-block {
+    width: 360px;
+}
+
+.analitik-block th {
+    font-family: inherit;
+}
+
+.analitik-block td {
+    display: flex;
+    width: 100px;
+    border-left: 1px solid #eaeaea;
+    justify-content: end;
+}
+
+.analitik-table {
+    display: none;
+    flex-direction: column;
+    align-items: end;
+}
+
+.hide-parent{
+    border-radius: 3px;
+    background: #4384d0;
+    border: none;
+    padding: 5px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-family: inherit;
+    font-weight: bold;
+    box-sizing: border-box;
+    color: #fff;
+    text-align: center;
+    user-select: none;
+}
+
+.save-pattern-menu {
+    padding: 30px;
+    max-height: 0;
+    background: #4384d0;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    animation: pattern-loader 1s forwards 1;
+    display: none;
+    overflow: hidden;
+    position: relative;
+}
+
+.save-pattern-menu > p {
+    position: absolute;
+    bottom: 0px;
+    right: 10px;
+    color: #eaeaea;
+    font-family: "Helvetica Neue";
+}
+
+.save-pattern-slot a {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 3px;
+    background: #4384d0;
+    border-radius: 5px;
+    color: #eaeaea;
+}
+
+.save-pattern-slot {
+    width: 100%;
+    height: 100px;
+    border-radius: 5px;
+    border: 2px solid #eaeaea;
+    color: #fff;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.save-pattern-slot:hover {
+    background: #4f9aef;
+}
+
+.save-pattern {
+    margin-bottom: 5px !important;
+}
+
+@keyframes pattern-loader {
+    0% {
+        padding: 0;
+        max-height: 0;
+    }
+    100% {
+        padding: 30px;
+        max-height: 1000px;
+    }
+}
+
+#getExtension {
+    font-weight: bold;
+}
+
+.param-item div {
+    font-size: 13px;
+}
+
+.param-item {
+    margin-bottom: 10px !important;
+}
+
+.lot-box {
+    width: 21px;
+    height: 21px;
+    border: 2px solid rgba(156, 156, 156, 0.8);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    margin: 0;
+    cursor: pointer;
+}
+
+.lot-mark {
+    width: 13px;
+    height: 13px;
+    border-radius: 4px;
+    background-color: rgba(156, 156, 156, 0.8);
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.lot-box input:checked + .lot-mark {
+    opacity: 1;
+}
+
+.action-lots {
+    width: auto;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-title {
+    width: 80px;
+}
+
+.actions {
+    width: 100%;
+    z-index: 1000px;
+    display: none;
+    position: fixed;
+    bottom: 0;
+    background-color: #fff;
+    border-top: 1px solid #4f9aef;
+    padding: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    justify-content: space-between;
+}
+
+.actions div {
+    display: flex;
+    gap: 5px;
+}
+
+.actions span {
+    display: flex;
+    align-items: center;
+}
+
+.action-lot {
+    background-color: #4f9aef;
+    border: none;
+    padding: 10px;
+    /* padding-right: 10px; */
+    border-radius: 10px;
+    width: auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #fff;
+}
+
+.btn-accept-order {
+    background-color: #4384d0 !important;
+    border-color: #4384d0 !important;
+}
+
+.btn-review {
+    background-color: rgb(255, 123, 0) !important;
+    border-color: rgb(255, 123, 0) !important;
+}
+
+#calculator {
+    border: none;
+    padding: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    outline: none;
+}
+
+.logo-anim {
+    position: relative;
+    transition: transform 0.3s ease;
+
+    &:hover { transform: scale(1.5); }
+    &:active { animation: spin 0.2s forwards; }
+}
+
+@keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+}
+
+.snow {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background-color: rgba(156, 156, 156, 0.8);
+    border-radius: 20px;
+    animation: snow 1s forwards;
+    pointer-events: none;
+}
+
+@keyframes snow {
+    100% {
+        opacity: 0;
+        transform: scale(2) translateY(15px);
+    }
+}
+
+/* Бинды в чате: внизу правой панели (информация о собеседнике), компактные чипы,
+   когда не помещаются — обёртка вверх. Резерв: у поля ввода (мобильная вёрстка). */
+#bind-right {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-end;
+    align-content: flex-end;
+    gap: 6px;
+    max-height: 260px;
+    overflow-y: auto;
+    z-index: 5;
+    scrollbar-width: thin;
+}
+
+/* Резервное место: справа снизу от поля ввода */
+.chat-form #bind-right {
+    left: auto;
+    right: 8px;
+    bottom: calc(100% + 8px);
+    width: min(62%, 360px);
+}
+
+.chat-detail-list.custom-scroll {
+    position: relative;
+}
+
+.btn_bind {
+    display: inline-block;
+    border: none;
+    padding: 5px 12px;
+    background: #2e6fbe !important;
+    color: #fff;
+    border-radius: 8px;
+    white-space: nowrap;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.btn_bind:hover {
+    background: #3d82dd !important;
+}
+
+.chat-form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    position: relative;
+}
+
+.btn-action {
+    border: none;
+    background: #4384d0 !important;
+    color: #fff;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.redirection-extension {
+    font-weight: bold;
+}
+
+.order-chat {
+    position: absolute;
+    top: 600px;
+}
+
+.stats-part {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+.accounts {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: 280px;
+    background: rgb(255, 255, 255);
+    border: 2px solid rgba(204, 204, 204, 0.883);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.add-multy-account {
+    text-align: center;
+    color: #4384d0;
+    border: 1px solid rgb(42, 45, 46, 0.883);
+    border-radius: 4px;
+    background: none;
+}
+
+.account-list {
+    flex-grow: 1;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    overflow: scroll;
+    width: 220px;
+}
+
+.loadAccount {
+    border-radius: 4px;
+    border: 1px solid rgb(42, 45, 46, 0.883);
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    background: none;
+}
+
+.account-list::-webkit-scrollbar {
+  display: none;
+}
+
+.multy-delete {
+    border: none;
+    background: none;
+}
+
+.sale-panel {
+    width: 100%;
+    background-color: #4384d0;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.title-block {
+    color: aliceblue;
+}
+
+.settings-block {
+    background:#2C6FB5;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.panel-product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.panel-product .product-description {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex-grow: 1;
+}
+
+.panel-product span, .panel-product a {
+    white-space: nowrap;
+    margin-right: 5px;
+}
+
+.panel-product .set-price {
+    min-width: 40px;
+}
+
+.panel-products {
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+}
+
+.background-info {
+    padding: 8px;
+    background: #1c4d85;
+    color: aliceblue;
+    border-radius: 5px;
+}
+
+.product-price {
+    min-width: 100px !important;
+    display: flex;
+    justify-content: right;
+}
+
+.product-name {
+    min-width: 120px;
+    max-width: 120px;
+}
+
+.set-status {
+    user-select: none;
+    cursor: pointer;
+}
+
+.user-status {
+    width: 7px;
+    height: 7px;
+    border-radius: 20px;
+    display: flex;
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+}
+
+.hv {
+    outline: 2px solid #4f9aef !important;
+}
+
+.custom-panels {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.custom-panels > div {
+    width: 370px;
+    background: linear-gradient(145deg, #ffffff, #f0f0f0);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    padding: 16px 20px;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.default-settings, .hover-settings {
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+}
+
+.checkbox-activate {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #1c1c1c;
+    box-sizing: border-box;
+    border-radius: 5px;
+    position: relative;
+}
+
+.checkbox-activate > label {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    user-select: none;
+}
+
+.checkbox-activate > label {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    user-select: none;
+}
+
+.checkbox-activate:has(input:checked) {
+  background-color: #73a9e7;
+}
+
+.range-box {
+    width: 100px !important;
+}
+
+.range-box::-webkit-slider-runnable-track {
+    height: 2px;
+    background: #ccc;
+    border-radius: 1px;
+}
+
+.range-box::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background: #4384d0;
+    cursor: pointer;
+    border-radius: 50%;
+    border: none;
+    margin-top: -7px;
+    box-shadow: 0 0 2px rgba(0,0,0,0.2);
+}
+
+.color-mark {
+    border: none;
+    border-radius: 5px;
+    width: 20px;
+    height: 23px;
+    box-sizing: border-box;
+    appearance: none;
+    padding: 0;
+    background: none;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.checkbox-label {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #efefef;
+    align-items: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.box-h {
+    display: flex;
+    gap: 5px;
+}
+
+.settings-action {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: end;
+}
+
+.settings-action label, .settings-action button {
+    border-radius: 5px;
+    width: 100px;
+    height: 30px;
+    border: 1px solid #3b3b3b;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.settings-action button:active {
+    background-color: #4f9aef;
+    color: aliceblue;
+}
+
+.switch-themes {
+    user-select: none;
+    cursor: pointer;
+}
+
+.switch-themes:has(input:checked) {
+    background-color: #478bd9;
+    color: aliceblue;
+}
+
+.hover-settings {
+    display: none;
+}
+
+.bg-url {
+    border: none;
+    border-radius: 4px;
+    padding: 3px;
+    outline: none;
+}
+ 
+.custom-load-main {
+    display: none !important;
+}
+
+.custom-load {
+    width: 100%;
+}
+
+.theme-shop {
+    color: #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.theme-shop > a {
+    height: 25px;
+    border: 2px;
+
+    &:hover {
+        color: black !important;
+    }
+}
+
+.custom-load::before {
+    content: "Выберите файл с темой";
+    display: flex;
+    padding: 5px;
+    color: rgb(139, 187, 235);
+    border-radius: 4px;
+    background-color: #1b1b1b;
+    cursor: pointer;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+@media (max-width: 600px) {
+    .order-chat {
+        position: relative !important;
+        top: 15px !important;
+    }
+
+    .lot-box {
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    .lot-mark {
+        width: 99%;
+    }
+
+    .action-title {
+        display: none !important;
+    }
+
+    .actions,
+    .actions div
+    {
+        flex-direction: column;
+    }
+
+    .actions div {
+        margin-top: 10px;
+    }
+}
+
+/* ══ Массовые операции с лотами (content/scripts/page/bulk-lots.js) ══════════
+   Акцент всегда сине-белый (как у остальных виджетов расширения), а фон, текст
+   и границы берутся из переменных --bl-*, которые скрипт считает из темы
+   страницы: FunPay правит сразу несколько тёмных тем (black/night/cosmo), и
+   захардкоженный #fff в них выглядит белым листом на чёрном. Значения по
+   умолчанию — светлая тема, чтобы виджет не рассыпался, если скрипт не успел
+   их проставить. !important там, где нас перекрывают правила темы. */
+
+:root {
+    --bl-panel: #fff;
+    --bl-input-bg: #fff;
+    --bl-fg: #23272e;
+    --bl-line: rgba(79, 154, 239, .6);
+    --bl-soft: rgba(79, 154, 239, .06);
+    --bl-shadow: rgba(0, 0, 0, .14);
+    --bl-accent: #4f9aef;
+    --bl-accent-strong: #4384d0;
+    /* фон кнопок — свои переменные: в тёмной теме текстовый акцент светлеет,
+       а белому тексту на залитой кнопке нужен прежний насыщенный синий. */
+    --bl-fill: #4f9aef;
+    --bl-fill-strong: #4384d0;
+}
+
+.bl-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    margin: 12px 0 16px;
+    padding: 12px 14px;
+    border: 1px solid var(--bl-line) !important;
+    border-radius: 10px;
+    background-color: var(--bl-panel) !important;
+    color: var(--bl-fg) !important;
+    box-shadow: 0 1px 4px var(--bl-shadow);
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.bl-bar-title {
+    font-weight: bold;
+}
+
+.bl-bar-hint {
+    font-size: 12px;
+    opacity: .55;
+}
+
+.bl-btn {
+    display: inline-block;
+    width: auto;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 8px 12px;
+    background-color: var(--bl-fill) !important;
+    color: #fff !important;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: normal;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+/* исключение — панель режимов (верхнее меню массовых операций): там каждый
+   режим на своей строке, чтобы кнопка включённого режима читалась сразу */
+.bl-bar .bl-btn {
+    display: block;
+    width: 100%;
+    white-space: normal;
+}
+
+/* режим включён — заливаем, выключен — только рамка. Никаких внутренних
+   белых рамок и теней: на белом тексте это выглядело как свечение. */
+.bl-bar .bl-btn:not(.is-on) {
+    background-color: transparent !important;
+    border-color: var(--bl-line) !important;
+    color: var(--bl-accent) !important;
+}
+
+.bl-btn:hover {
+    filter: brightness(1.08);
+}
+
+.bl-btn:disabled {
+    opacity: .45;
+    cursor: default;
+}
+
+.bl-btn.bl-primary {
+    background-color: var(--bl-fill-strong) !important;
+}
+
+.bl-btn.bl-danger {
+    background-color: #d9534f !important;
+}
+
+.bl-btn.bl-ghost {
+    background-color: transparent !important;
+    border: 1px solid var(--bl-line) !important;
+    color: var(--bl-accent) !important;
+}
+
+.bl-btn.is-on {
+    background-color: var(--bl-fill-strong) !important;
+    border-color: var(--bl-fill-strong) !important;
+    color: #fff !important;
+}
+
+.bl-count-off {
+    display: inline-block;
+    min-width: 18px;
+    padding: 0 4px;
+    margin-left: 4px;
+    border-radius: 8px;
+    background-color: var(--bl-fill) !important;
+    color: #fff !important;
+    font-size: 12px;
+}
+
+/* переключатель «% / фикс» */
+
+.bl-seg {
+    display: flex;
+    border: 1px solid var(--bl-line) !important;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bl-seg-btn {
+    border: none;
+    background: transparent !important;
+    color: var(--bl-accent) !important;
+    padding: 8px 6px;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.bl-seg-btn.is-on {
+    background-color: var(--bl-fill-strong) !important;
+    color: #fff !important;
+}
+
+.bl-input {
+    width: 170px;
+    padding: 8px 10px;
+    border: 1px solid var(--bl-line) !important;
+    border-radius: 10px;
+    outline: none;
+    background-color: var(--bl-input-bg) !important;
+    color: var(--bl-fg) !important;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.bl-input::placeholder {
+    opacity: .55;
+}
+
+/* квадратики с галочкой: правый столбец строки лота, как .action-lots у
+   пакетных операций профиля (и заголовок столбца — как их «Выбрать») */
+
+a.tc-item > .bl-box,
+.tc-header > .bl-choice-head {
+    flex: 0 0 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tc-header > .bl-choice-head {
+    font-size: 12px;
+    opacity: .55;
+    white-space: nowrap;
+}
+
+.bl-box {
+    display: flex !important;
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    margin: auto;
+    border: 2px solid var(--bl-line);
+    border-radius: 6px;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.bl-box .bl-mark {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    background-color: var(--bl-fill);
+    opacity: 0;
+    transition: opacity .15s;
+}
+
+.bl-box.is-on {
+    border-color: var(--bl-accent);
+}
+
+.bl-box.is-on .bl-mark {
+    opacity: 1;
+}
+
+.bl-box.is-part .bl-mark {
+    opacity: 1;
+    background-color: rgba(79, 154, 239, .4);
+}
+
+.bl-box-cat {
+    display: inline-flex !important;
+    vertical-align: middle;
+    margin: 0 0 0 8px;
+    width: 20px;
+    height: 20px;
+}
+
+.bl-box-cat .bl-mark {
+    width: 10px;
+    height: 10px;
+}
+
+/* предпросмотр цены и флаги скана внутри строки лота */
+
+.bl-preview,
+.bl-flag {
+    pointer-events: none;
+    font-size: 12px;
+    line-height: 1.3;
+    margin-top: 4px;
+    color: var(--bl-accent-strong) !important;
+    font-weight: normal;
+}
+
+.bl-preview.is-warn {
+    color: #e05252 !important;
+}
+
+.bl-flag {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 6px;
+    background-color: rgba(217, 83, 79, .18) !important;
+    color: #e05252 !important;
+}
+
+.bl-flag.is-ok {
+    background-color: rgba(79, 154, 239, .18) !important;
+    color: var(--bl-accent-strong) !important;
+}
+
+/* нижняя панель действий (по образцу .actions из пакетных операций) */
+
+.bl-actions {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1060;
+    background-color: var(--bl-panel) !important;
+    color: var(--bl-fg) !important;
+    border-top: 1px solid var(--bl-line) !important;
+    padding: 14px 20px;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    box-shadow: 0 -1px 6px var(--bl-shadow);
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.bl-log {
+    display: flex;
+    align-items: center;
+    flex: 1 1 260px;
+    min-width: 0;
+    font-size: 13px;
+}
+
+.bl-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+/* список снятых лотов для возврата активности */
+
+.bl-panel {
+    display: none;
+    position: fixed;
+    left: 16px;
+    bottom: 96px;
+    z-index: 1059;
+    width: min(560px, calc(100% - 32px));
+    max-height: 40vh;
+    overflow: auto;
+    padding: 12px 14px;
+    border: 1px solid var(--bl-line) !important;
+    border-radius: 10px;
+    background-color: var(--bl-panel) !important;
+    color: var(--bl-fg) !important;
+    box-shadow: 0 6px 18px var(--bl-shadow);
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.bl-panel-head {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.bl-panel-note {
+    font-weight: normal;
+    font-size: 12px;
+    opacity: .55;
+    margin-left: 6px;
+}
+
+.bl-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--bl-soft);
+    cursor: pointer;
+}
+
+.bl-row-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.bl-row-sub {
+    font-size: 12px;
+    opacity: .6;
+    white-space: nowrap;
+}
+
+.bl-empty {
+    opacity: .6;
+    font-size: 13px;
+}
+
+/* причины отказов и пропусков прямо под панелью действий */
+
+.bl-refusals {
+    flex: 1 1 100%;
+    max-height: 30vh;
+    overflow: auto;
+    margin: 0 0 4px;
+    padding: 8px 10px;
+    border: 1px solid var(--bl-line) !important;
+    border-radius: 8px;
+    background-color: var(--bl-soft) !important;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+/* Одна строка на всю панель: в каких категориях цена в строке ≠ цена лота.
+   Без неё предпросмотр выглядит враньем (в строке 275.00, а пишем 219.27). */
+.bl-scale-note {
+    flex: 1 1 100%;
+    margin: 0 0 4px;
+    padding: 6px 10px;
+    border-left: 3px solid var(--bl-accent) !important;
+    background-color: var(--bl-soft) !important;
+    color: var(--bl-fg) !important;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.bl-refusals-head {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.bl-refusal {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.bl-refusal b {
+    flex: 0 0 auto;
+}
+
+.bl-refusal span {
+    opacity: .8;
+}
+
+@media (max-width: 600px) {
+    .bl-bar {
+        padding: 10px;
+    }
+
+    .bl-bar-hint {
+        display: none;
+    }
+
+    .bl-actions,
+    .bl-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .bl-input {
+        width: 100%;
+    }
+
+    .bl-box {
+        flex-basis: 20px;
+        width: 20px;
+        height: 20px;
+        margin: auto;
+    }
+
+    a.tc-item > .bl-box,
+    .tc-header > .bl-choice-head {
+        flex-basis: 34px;
+    }
+
+    .tc-header > .bl-choice-head {
+        font-size: 11px;
+    }
+
+    .bl-panel {
+        bottom: 150px;
+    }
+}
